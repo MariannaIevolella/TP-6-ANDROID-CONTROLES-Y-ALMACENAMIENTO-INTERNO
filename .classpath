@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="TP6_Android_GRUPO10/app/src/androidTest/java"/>
+	<classpathentry kind="src" path="TP6_Android_GRUPO10/app/src/main/java"/>
+	<classpathentry kind="src" path="TP6_Android_GRUPO10/app/src/test/java"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/compile_and_runtime_not_namespaced_r_class_jar/debug/processDebugResources/R.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/base.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/abf56ff7bfb363faa43b67e534ee6736fe659535fb98537b4592f2fac417f00e_0.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/abf56ff7bfb363faa43b67e534ee6736fe659535fb98537b4592f2fac417f00e_1.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/abf56ff7bfb363faa43b67e534ee6736fe659535fb98537b4592f2fac417f00e_2.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/abf56ff7bfb363faa43b67e534ee6736fe659535fb98537b4592f2fac417f00e_3.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/abf56ff7bfb363faa43b67e534ee6736fe659535fb98537b4592f2fac417f00e_4.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/app/build/intermediates/project_dex_archive/debug/dexBuilderDebug/out/abf56ff7bfb363faa43b67e534ee6736fe659535fb98537b4592f2fac417f00e_5.jar"/>
+	<classpathentry kind="lib" path="TP6_Android_GRUPO10/gradle/wrapper/gradle-wrapper.jar"/>
+	<classpathentry kind="output" path="TP6_Android_GRUPO10/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes"/>
+</classpath>

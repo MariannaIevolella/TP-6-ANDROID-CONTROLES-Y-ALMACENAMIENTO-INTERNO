@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">TP6_Android_GRUPO10</string>
+    <string-array name="spTipoContacto">
+        <item>Casa</item>
+        <item>Trabajo</item>
+        <item>Móvil</item>
+    </string-array>
+
+    <string-array name="spTipoEmail">
+        <item>Personal</item>
+        <item>Trabajo</item>
+        <item>Otro</item>
+    </string-array>
+</resources>

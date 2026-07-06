@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TP6_Android_GRUPO10</string>
+    <string-array name="spTipoTelefono">
+        <item>Casa</item>
+        <item>Trabajo</item>
+        <item>Móvil</item>
+    </string-array>
+</resources>
